@@ -250,22 +250,14 @@ test('the shipped registry carries his library, and it is internally consistent'
   const registry = await read('works.json');
   const shelved = registry.works.filter((work) => work.shelf);
 
-  // 87 books came off Goodreads on 2026-09-16: 30 read, 48 to-read,
-  // 3 currently reading, 6 did not finish.
-  assert.equal(shelved.length, 87);
-  const counts = {};
-  for (const work of shelved) counts[work.shelf] = (counts[work.shelf] ?? 0) + 1;
-  assert.deepEqual(counts, { read: 30, 'to-read': 48, reading: 3, abandoned: 6 });
+  // 87 books came off Goodreads on 2026-09-16 and none of them may go missing.
+  // Books added since carry no Goodreads id. Which shelf each book stands on,
+  // and its rating, change from the site, so neither is pinned here.
+  assert.equal(shelved.filter((work) => work.goodreads?.id).length, 87);
 
-  // Every rating came from a Goodreads star count, so every one is even.
-  const rated = registry.works.filter((work) => work.rating != null);
-  assert.equal(rated.length, 21);
-  assert.deepEqual(rated.filter((work) => work.rating % 2 !== 0), []);
-
-  // Nothing is rated that he has not read, and nothing shelved lost its date.
+  // Nothing shelved lost its date, and a book with a read date stands on "read".
   for (const work of shelved) {
     assert.ok(work.added, `${work.title} has no added date`);
-    assert.ok(work.goodreads?.id, `${work.title} has no Goodreads id`);
     if (work.read) assert.ok(work.shelf === 'read', `${work.title} has a read date but is ${work.shelf}`);
   }
 

@@ -165,6 +165,14 @@
       "url": "https://www.youtube.com/watch?v=H43e72-2aAs"
     },
     {
+      "title": "AIs might overthrow the government within a year",
+      "author": "Paul Christiano",
+      "year": 2026,
+      "kind": "interview",
+      "subject": "technology",
+      "url": "https://youtu.be/SyHM5hNPAEo"
+    },
+    {
       "title": "Andrej Karpathy: From Vibe Coding to Agentic Engineering w/ Stephanie Zhan",
       "author": "Andrej Karpathy",
       "year": 2026,
@@ -340,6 +348,22 @@
       "added": "2024-08-12"
     },
     {
+      "title": "Co-Existence: The Next Phase of AI",
+      "author": "Ethan Mollick",
+      "year": 2026,
+      "kind": "book",
+      "subject": "technology",
+      "shelf": "to-read",
+      "pages": 240,
+      "added": "2026-11-28",
+      "cover": "assets/covers/co-existence-the-next-phase-of-ai.webp",
+      "coverSize": [
+        530,
+        800
+      ],
+      "coverSource": "penguinrandomhouse:9798217181391"
+    },
+    {
       "title": "Crime and Punishment",
       "author": "Fyodor Dostoevsky",
       "year": 1866,
@@ -389,6 +413,22 @@
         "url": "https://www.goodreads.com/book/show/208707460"
       },
       "added": "2026-08-31"
+    },
+    {
+      "title": "Deep Work: Rules for Focused Success in a Distracted World",
+      "author": "Cal Newport",
+      "year": 2016,
+      "kind": "book",
+      "subject": "psychology",
+      "shelf": "to-read",
+      "pages": 302,
+      "added": "2026-11-28",
+      "cover": "assets/covers/deep-work-rules-for-focused-success-in-a-distracted-world.webp",
+      "coverSize": [
+        509,
+        800
+      ],
+      "coverSource": "openlibrary:15150797"
     },
     {
       "title": "Demis Hassabis: DeepMind - AI, Superintelligence & the Future of Humanity",
@@ -589,6 +629,22 @@
         "url": "https://www.goodreads.com/book/show/40718726"
       },
       "added": "2024-08-12"
+    },
+    {
+      "title": "Good Habits, Bad Habits: The Science of Making Positive Changes That Stick",
+      "author": "Wendy Wood",
+      "year": 2019,
+      "kind": "book",
+      "subject": "psychology",
+      "shelf": "to-read",
+      "pages": 320,
+      "added": "2026-11-28",
+      "cover": "assets/covers/good-habits-bad-habits-the-science-of-making-positive-changes-that-stick.webp",
+      "coverSize": [
+        326,
+        500
+      ],
+      "coverSource": "openlibrary:10251014"
     },
     {
       "title": "Groundwork of the Metaphysics of Morals",

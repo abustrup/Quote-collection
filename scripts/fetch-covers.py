@@ -107,6 +107,15 @@ COVER_PINS = {
     # edition he shelved has only a 228px thumbnail. This is another Goodreads
     # edition of the same English book, at the floor and sharp.
     "Deep Utopia: Life and Meaning in a Solved World": ("goodreads:211858058", f"{GR}/1718971000l/211858058.jpg"),
+
+    # Out in October 2026, and Open Library has no record of it yet: the
+    # publisher's own cover for the US edition (ISBN 9798217181391).
+    "Co-Existence: The Next Phase of AI": ("penguinrandomhouse:9798217181391",
+                                           "https://images.penguinrandomhouse.com/cover/d/9798217181391"),
+    # The search's pick was a photo of a creased paperback; this is the clean
+    # UK edition.
+    "Good Habits, Bad Habits: The Science of Making Positive Changes That Stick":
+        ("openlibrary:10251014", OL_ID.format(10251014)),
 }
 
 USER_AGENT = (
