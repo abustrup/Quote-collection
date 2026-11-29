@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-11-28T17:47:50.913Z",
+  "updatedAt": "2026-11-29T21:08:31.180Z",
   "quotes": [
     {
       "id": "q_9641f066b009",
@@ -7535,6 +7535,36 @@
       "favorite": false,
       "note": "",
       "addedAt": "2026-08-31"
+    },
+    {
+      "id": "q_690c7ac865a0",
+      "text": "They build a software factory that builds the product. They don't build the product. So the software factory builds the product. That level of indirection is what is going to happen in all jobs.",
+      "author": "Satya Nadella",
+      "work": "Satya Nadella on the New Algorithm",
+      "workKind": "interview",
+      "year": 2026,
+      "source": {
+        "kind": "curated",
+        "url": "https://youtu.be/MsZmV9wzEZ8?t=1676",
+        "locator": "Satya Nadella to Andrew Ross Sorkin · 27:56, on a Microsoft software team of about 11 developers"
+      },
+      "tags": [
+        "ai",
+        "software",
+        "jobs"
+      ],
+      "themes": [
+        "work",
+        "technology"
+      ],
+      "lang": "en",
+      "verification": {
+        "status": "reported",
+        "note": "Read in YouTube's machine caption track (en-orig) of the video, fetched with yt-dlp on 2026-11-29, and lined up against that transcript word by word. Not checked against the audio. Edits to the transcript wording: removed \"by the way\" (filler)."
+      },
+      "favorite": false,
+      "note": "",
+      "addedAt": "2026-11-29"
     }
   ]
 }
