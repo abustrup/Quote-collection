@@ -6220,6 +6220,35 @@
       "addedAt": "2026-11-23"
     },
     {
+      "id": "q_18df13a61211",
+      "text": "Because you train those systems to get a high score on training environments over and over again, they will end up with a motivation to get a high score in training environments.",
+      "author": "Paul Christiano",
+      "work": "AIs might overthrow the government within a year",
+      "workKind": "interview",
+      "year": 2026,
+      "source": {
+        "kind": "manual",
+        "url": "https://youtu.be/SyHM5hNPAEo?t=771",
+        "locator": "Paul Christiano to Dwarkesh Patel · 12:51, on why AIs want a high score"
+      },
+      "tags": [
+        "ai",
+        "alignment"
+      ],
+      "themes": [
+        "technology",
+        "risk"
+      ],
+      "lang": "en",
+      "verification": {
+        "status": "reported",
+        "note": "Read in the uploader's own caption track (en) of the video, fetched with yt-dlp on 2026-11-28, and lined up against that transcript word by word. Not checked against the audio. No words cut, changed or added."
+      },
+      "favorite": false,
+      "note": "",
+      "addedAt": "2026-11-28"
+    },
+    {
       "id": "q_4ff8f84fd393",
       "text": "I hear all these stories about how AI's solving famous open problems in math, and I can't even get it to answer questions about when restaurants are open.",
       "author": "Paul Graham",
@@ -7506,35 +7535,6 @@
       "favorite": false,
       "note": "",
       "addedAt": "2026-08-31"
-    },
-    {
-      "id": "q_18df13a61211",
-      "text": "Because you train those systems to get a high score on training environments over and over again, they will end up with a motivation to get a high score in training environments.",
-      "author": "Paul Christiano",
-      "work": "AIs might overthrow the government within a year",
-      "workKind": "interview",
-      "year": 2026,
-      "source": {
-        "kind": "manual",
-        "url": "https://youtu.be/SyHM5hNPAEo?t=771",
-        "locator": "Paul Christiano to Dwarkesh Patel · 12:51, on why AIs want a high score"
-      },
-      "tags": [
-        "ai",
-        "alignment"
-      ],
-      "themes": [
-        "technology",
-        "risk"
-      ],
-      "lang": "en",
-      "verification": {
-        "status": "reported",
-        "note": "Read in the uploader's own caption track (en) of the video, fetched with yt-dlp on 2026-11-28, and lined up against that transcript word by word. Not checked against the audio. No words cut, changed or added."
-      },
-      "favorite": false,
-      "note": "",
-      "addedAt": "2026-11-28"
     }
   ]
 }
