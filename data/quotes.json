@@ -6880,6 +6880,65 @@
       "addedAt": "2026-08-04"
     },
     {
+      "id": "q_addc0ad5935f",
+      "text": "I think that's one of the other things you should count on is this is not just a physical asset, it's a physical asset with software and you can use software to make even old hardware more productive for a longer period of time.",
+      "author": "Satya Nadella",
+      "work": "Satya Nadella on the New Algorithm",
+      "workKind": "interview",
+      "year": 2026,
+      "source": {
+        "kind": "manual",
+        "url": "https://youtu.be/MsZmV9wzEZ8?t=1385",
+        "locator": "Satya Nadella to Andrew Ross Sorkin · 23:05, on how fast AI chips lose value"
+      },
+      "tags": [
+        "ai",
+        "economics"
+      ],
+      "themes": [
+        "technology",
+        "money"
+      ],
+      "lang": "en",
+      "verification": {
+        "status": "reported",
+        "note": "Read in YouTube's machine caption track (en-orig) of the video, fetched with yt-dlp on 2026-11-29, and lined up against that transcript word by word. Not checked against the audio. No words cut, changed or added. The quote starts mid-sentence, after \"…So therefore\"."
+      },
+      "favorite": false,
+      "note": "",
+      "addedAt": "2026-11-30"
+    },
+    {
+      "id": "q_690c7ac865a0",
+      "text": "They build a software factory that builds the product. They don't build the product. So the software factory builds the product. That level of indirection is what is going to happen in all jobs.",
+      "author": "Satya Nadella",
+      "work": "Satya Nadella on the New Algorithm",
+      "workKind": "interview",
+      "year": 2026,
+      "source": {
+        "kind": "curated",
+        "url": "https://youtu.be/MsZmV9wzEZ8?t=1676",
+        "locator": "Satya Nadella to Andrew Ross Sorkin · 27:56, on a Microsoft software team of about 11 developers"
+      },
+      "tags": [
+        "ai",
+        "software",
+        "jobs"
+      ],
+      "themes": [
+        "work",
+        "technology"
+      ],
+      "lang": "en",
+      "verification": {
+        "status": "reported",
+        "note": "Read in YouTube's machine caption track (en-orig) of the video, fetched with yt-dlp on 2026-11-29, and lined up against that transcript word by word. Not checked against the audio. Edits to the transcript wording: removed \"by the way\" (filler)."
+      },
+      "favorite": false,
+      "note": "",
+      "addedAt": "2026-11-29"
+    },
+    {
       "id": "q_071385dd70f3",
       "text": "If you know the enemy and know yourself, you need not fear the result of a hundred battles. If you know yourself but not the enemy, for every victory gained you will also suffer a defeat. If you know neither the enemy nor yourself, you will succumb in every battle.",
       "author": "Sun Tzu",
@@ -7535,65 +7594,6 @@
       "favorite": false,
       "note": "",
       "addedAt": "2026-08-31"
-    },
-    {
-      "id": "q_690c7ac865a0",
-      "text": "They build a software factory that builds the product. They don't build the product. So the software factory builds the product. That level of indirection is what is going to happen in all jobs.",
-      "author": "Satya Nadella",
-      "work": "Satya Nadella on the New Algorithm",
-      "workKind": "interview",
-      "year": 2026,
-      "source": {
-        "kind": "curated",
-        "url": "https://youtu.be/MsZmV9wzEZ8?t=1676",
-        "locator": "Satya Nadella to Andrew Ross Sorkin · 27:56, on a Microsoft software team of about 11 developers"
-      },
-      "tags": [
-        "ai",
-        "software",
-        "jobs"
-      ],
-      "themes": [
-        "work",
-        "technology"
-      ],
-      "lang": "en",
-      "verification": {
-        "status": "reported",
-        "note": "Read in YouTube's machine caption track (en-orig) of the video, fetched with yt-dlp on 2026-11-29, and lined up against that transcript word by word. Not checked against the audio. Edits to the transcript wording: removed \"by the way\" (filler)."
-      },
-      "favorite": false,
-      "note": "",
-      "addedAt": "2026-11-29"
-    },
-    {
-      "id": "q_addc0ad5935f",
-      "text": "I think that's one of the other things you should count on is this is not just a physical asset, it's a physical asset with software and you can use software to make even old hardware more productive for a longer period of time.",
-      "author": "Satya Nadella",
-      "work": "Satya Nadella on the New Algorithm",
-      "workKind": "interview",
-      "year": 2026,
-      "source": {
-        "kind": "manual",
-        "url": "https://youtu.be/MsZmV9wzEZ8?t=1385",
-        "locator": "Satya Nadella to Andrew Ross Sorkin · 23:05, on how fast AI chips lose value"
-      },
-      "tags": [
-        "ai",
-        "economics"
-      ],
-      "themes": [
-        "technology",
-        "money"
-      ],
-      "lang": "en",
-      "verification": {
-        "status": "reported",
-        "note": "Read in YouTube's machine caption track (en-orig) of the video, fetched with yt-dlp on 2026-11-29, and lined up against that transcript word by word. Not checked against the audio. No words cut, changed or added. The quote starts mid-sentence, after \"…So therefore\"."
-      },
-      "favorite": false,
-      "note": "",
-      "addedAt": "2026-11-30"
     }
   ]
 }
