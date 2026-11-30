@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-11-29T21:08:31.180Z",
+  "updatedAt": "2026-11-30T00:46:03.577Z",
   "quotes": [
     {
       "id": "q_9641f066b009",
@@ -7565,6 +7565,35 @@
       "favorite": false,
       "note": "",
       "addedAt": "2026-11-29"
+    },
+    {
+      "id": "q_addc0ad5935f",
+      "text": "I think that's one of the other things you should count on is this is not just a physical asset, it's a physical asset with software and you can use software to make even old hardware more productive for a longer period of time.",
+      "author": "Satya Nadella",
+      "work": "Satya Nadella on the New Algorithm",
+      "workKind": "interview",
+      "year": 2026,
+      "source": {
+        "kind": "manual",
+        "url": "https://youtu.be/MsZmV9wzEZ8?t=1385",
+        "locator": "Satya Nadella to Andrew Ross Sorkin · 23:05, on how fast AI chips lose value"
+      },
+      "tags": [
+        "ai",
+        "economics"
+      ],
+      "themes": [
+        "technology",
+        "money"
+      ],
+      "lang": "en",
+      "verification": {
+        "status": "reported",
+        "note": "Read in YouTube's machine caption track (en-orig) of the video, fetched with yt-dlp on 2026-11-29, and lined up against that transcript word by word. Not checked against the audio. No words cut, changed or added. The quote starts mid-sentence, after \"…So therefore\"."
+      },
+      "favorite": false,
+      "note": "",
+      "addedAt": "2026-11-30"
     }
   ]
 }
