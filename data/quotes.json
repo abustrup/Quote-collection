@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-11-30T00:46:03.577Z",
+  "updatedAt": "2026-12-03T20:27:09.232Z",
   "quotes": [
     {
       "id": "q_9641f066b009",
@@ -7594,6 +7594,35 @@
       "favorite": false,
       "note": "",
       "addedAt": "2026-08-31"
+    },
+    {
+      "id": "q_eeb824ebd44e",
+      "text": "No past technology is a fair comparison for AI. The only thing in the same league is the evolution of Homo sapiens and our relationship to other species.",
+      "author": "Bill Gates",
+      "work": "An interview with Bill Gates",
+      "workKind": "interview",
+      "year": 2026,
+      "source": {
+        "kind": "curated",
+        "url": "https://www.economist.com/insider/the-insider/an-interview-with-bill-gates",
+        "locator": "Gates to Zanny Minton Beddoes, The Economist Insider · paraphrase of four caption fragments, time not recorded"
+      },
+      "tags": [
+        "ai",
+        "paraphrase"
+      ],
+      "themes": [
+        "technology",
+        "risk"
+      ],
+      "lang": "en",
+      "verification": {
+        "status": "disputed",
+        "note": "Paraphrase, not Gates's words. Written from four screenshots of the video's automatic captions (The Economist Insider, recorded 2026-12-03). The order of the fragments and AI as the subject are inferred from the interview's topic. The time in the video was not recorded and nothing was checked against the audio."
+      },
+      "favorite": false,
+      "note": "A paraphrase, not Gates's own words.",
+      "addedAt": "2026-12-03"
     }
   ]
 }
