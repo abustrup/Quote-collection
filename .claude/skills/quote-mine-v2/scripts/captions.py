@@ -198,6 +198,7 @@ class Cleaner:
     def __init__(self):
         self.entities = 0
         self.stray = 0
+        self.untimed = 0  # machine-caption fragments kept although they carry no word times
 
     def line(self, raw: str) -> str:
         # Unescape first: a stray header arrives as "00:01:02.000 --&gt; 00:01:04.000" and the
@@ -208,6 +209,31 @@ class Cleaner:
         self.stray += n
         s = TAG.sub("", s)
         return re.sub(r"\s+", " ", s).strip()
+
+
+def _plain(raw: str) -> str:
+    """A caption line as plain text, for comparing lines only (it counts nothing in a Cleaner)."""
+    s = STRAY_HEADER.sub(" ", html.unescape(raw))
+    return re.sub(r"\s+", " ", TAG.sub("", s)).strip()
+
+
+def _words_of(plain: str) -> list[str]:
+    """Lower-case words of a plain caption line for comparing, without a speaker change mark or
+    trailing punctuation."""
+    ws = [w for w in plain.lower().split() if w != ">>"]
+    return [w.rstrip(",.?!;:") for w in ws]
+
+
+def _starts_the_line(fragment: str, line: str | None) -> bool:
+    """True when `fragment` (an untagged caption line) is only how the tagged `line` begins: the same
+    words, the last one possibly still cut short ("it" before "it's")."""
+    if not line:
+        return False
+    f, t = _words_of(fragment), _words_of(line)
+    if not f or len(f) > len(t) or f[:-1] != t[:len(f) - 1]:
+        return False
+    last, whole = f[-1], t[len(f) - 1]
+    return last == whole or whole.startswith(last + "'") or whole.startswith(last + "’")
 
 
 TIME_TAG = re.compile(r"<(\d{1,2}:\d{2}:\d{2}[.,]\d{3}|\d{2}:\d{2}[.,]\d{3})>")
@@ -240,15 +266,51 @@ def entries_timed(cues, kind: str, cleaner: Cleaner):
     if kind == "asr" and tagged:
         # YouTube's machine track repeats the previous line in every cue and marks the new
         # words with <c> tags; hold cues (10 ms) carry only the repeat. Keep the tagged lines.
-        for start, end, body in cues:
-            fresh = [l for l in body if "<c>" in l or re.search(r"<\d{2}:\d{2}", l)]
-            if not fresh:
-                continue
-            marked = TIME_TAG.sub(lambda m: f"{_SENT_OPEN}{to_seconds(m.group(1)):.3f}{_SENT_CLOSE}", " ".join(fresh))
-            cleaned = cleaner.line(marked)
-            text = re.sub(r"\s+", " ", _SENT.sub("", cleaned)).strip()
-            if text:
-                out.append((start, end, text, _word_times(cleaned, start)))
+        # A sentence's last word or two can arrive with no tags at all, as the second line of a
+        # cue ("really gods, they will not remain your" / "slaves."), and the next cue then
+        # repeats it as its first line. Those words exist nowhere else, and keeping only tagged
+        # lines dropped them [found 2026-11-23, verified 2026-12-03: 107 such cues in one video,
+        # among them "slaves", "delusions", "anything," and "weapons"]. So an untagged line is
+        # kept when it is no repeat of a line in the cue before it, and carries no word times.
+        # The other thing such a line can be is the first word of the NEXT line, shown early
+        # ("in", and two cues on "in accumulating more power,"): that word is in the tagged
+        # line already, so it is skipped [found 2026-12-03, a first version doubled them].
+        def is_timed(l: str) -> bool:
+            return "<c>" in l or bool(re.search(r"<\d{2}:\d{2}", l))
+
+        def next_timed(i: int):
+            for _s, _e, b in cues[i + 1:i + 4]:
+                for l in b:
+                    if is_timed(l):
+                        return _plain(l)
+            return None
+
+        previous: set[str] = set()
+        for ci, (start, end, body) in enumerate(cues):
+            groups: list[tuple[bool, list[str]]] = []  # (has word times, lines), in cue order
+            for l in body:
+                timed = is_timed(l)
+                if not timed and (not _plain(l) or _plain(l) in previous):
+                    continue  # blank, or the rolling repeat of the cue before
+                if not timed and _starts_the_line(_plain(l), next_timed(ci)):
+                    continue  # the first word of the next line, shown early
+                if timed and groups and groups[-1][0]:
+                    groups[-1][1].append(l)  # consecutive timed lines stay one entry, as before
+                else:
+                    groups.append((timed, [l]))
+            previous = {k for k in (_plain(l) for l in body) if k}
+            for timed, lines in groups:
+                if timed:
+                    marked = TIME_TAG.sub(lambda m: f"{_SENT_OPEN}{to_seconds(m.group(1)):.3f}{_SENT_CLOSE}", " ".join(lines))
+                    cleaned = cleaner.line(marked)
+                    text = re.sub(r"\s+", " ", _SENT.sub("", cleaned)).strip()
+                    if text:
+                        out.append((start, end, text, _word_times(cleaned, start)))
+                else:
+                    text = cleaner.line(lines[0])
+                    if text:
+                        cleaner.untimed += 1
+                        out.append((start, end, text, None))
         return out
     last = None
     for start, end, body in cues:

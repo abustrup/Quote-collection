@@ -43,12 +43,13 @@ neither.
 
 **Caption cut-offs.** Machine tracks drop a sentence's last word and sometimes end a sentence mid-clause
 at a cue boundary. A line that ends oddly is not filed; say it was dropped for that. Part of this is the
-script and not the track: in a machine track `transcript.txt` can lack the last word of a cue that the raw
-`source.*.vtt` has (26 of 6,241 words in one 30-minute talk, 247 of 14,041 in a 70-minute interview:
-"behind as a [programmer.]", "use [10] codex", "going totally [nuts]"),
-because that word sits only in an untagged line. So for every line that ends where a sentence could go on,
-and for every line whose last word is a number, search the raw track for the words after it
-(`grep -n "<the last four words>" source.*.vtt`) before you trust the ending.
+script and not the track: until 2026-12-03 `captions.py` dropped the last word of a cue that sits only in an
+untagged line of the raw `source.*.vtt` (107 of 10,643 words in a 67-minute interview, 135 of 12,071 in a
+74-minute one: "behind as a [programmer.]", "use [10] codex", "going totally [nuts]", "remain your [slaves.]").
+It is fixed and checked against YouTube's own word-by-word track, which now differs by 1 and 4 words in those two,
+both words YouTube itself shows twice. A transcript made before that date can still lack such words, so fetch it
+again. For every line that ends where a sentence could go on, and for every line whose last word is a number,
+search the raw track for the words after it (`grep -n "<the last four words>" source.*.vtt`) before you trust the ending.
 
 **Caption spellings.** Names and compounds arrive split or misspelt (`selfregulate`, `open AI`,
 `antonyym`, `alpha fold two`). A respell edit puts the right spelling in the quote and the note says so.

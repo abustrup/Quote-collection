@@ -126,6 +126,35 @@ mostly a useless toy. [music] Whereas
 Aster<00:00:08.240><c> can</c><00:00:08.559><c> build</c><00:00:08.880><c> whole</c><00:00:09.120><c> video</c><00:00:09.360><c> games</c><00:00:09.679><c> from</c>
 """
 
+# Real shapes from YouTube's machine track (a 70-minute interview and a 40-minute one, checked 2026-12-03
+# against YouTube's own word-by-word track): a sentence's last word arrives as an untagged second line
+# ("slaves."), and the first word of the next line is shown early ("in", "it") before the tagged line has it.
+_HOLD = " \n"
+ASR_UNTAGGED_VTT = (
+    "WEBVTT\nKind: captions\nLanguage: en\n\n"
+    "00:00:12.500 --> 00:00:14.990\nAnd that doesn't make sense. If they are\n"
+    "really<00:00:12.800><c> gods,</c><00:00:13.600><c> they</c><00:00:13.800><c> will</c><00:00:14.000><c> not</c>"
+    "<00:00:14.400><c> remain</c><00:00:14.800><c> your</c>\n\n"
+    "00:00:14.990 --> 00:00:15.000\nreally gods, they will not remain your\n" + _HOLD + "\n"
+    "00:00:15.000 --> 00:00:16.990\nreally gods, they will not remain your\nslaves.\n\n"
+    "00:00:16.990 --> 00:00:17.000\nslaves.\n" + _HOLD + "\n"
+    "00:00:17.000 --> 00:00:19.390\nslaves.\n"
+    ">> Yuval,<00:00:17.600><c> great</c><00:00:17.900><c> to</c><00:00:18.300><c> see</c><00:00:18.500><c> you</c><00:00:18.600><c> again.</c>\n\n"
+    "00:15:34.000 --> 00:15:37.490\num the story is not so simple.\n"
+    "Humans<00:15:35.000><c> have</c><00:15:36.000><c> been</c><00:15:36.500><c> incredibly</c><00:15:37.000><c> successful</c>\n\n"
+    "00:15:37.490 --> 00:15:37.500\nHumans have been incredibly successful\n" + _HOLD + "\n"
+    "00:15:37.500 --> 00:15:38.490\nHumans have been incredibly successful\nin\n\n"
+    "00:15:38.490 --> 00:15:38.500\nin\n" + _HOLD + "\n"
+    "00:15:38.500 --> 00:15:41.290\nin\n"
+    "in<00:15:38.701><c> accumulating</c><00:15:39.401><c> more</c><00:15:39.601><c> power,</c>\n\n"
+    "00:07:40.000 --> 00:07:42.000\nor wanted to develop AI don't realize that\n"
+    "it\n\n"
+    "00:07:42.000 --> 00:07:42.010\nit\n" + _HOLD + "\n"
+    "00:07:42.010 --> 00:07:44.000\nit\n"
+    "it's<00:07:42.300><c> incredibly</c><00:07:42.800><c> scary.</c>\n"
+)
+
+
 DESCRIPTION = "A talk on the bottleneck. Waymo is the example. Thanks to OpenAI."
 
 
@@ -759,6 +788,53 @@ class Timing(unittest.TestCase):
         self.assertAlmostEqual(words["GBT3.5"], 0.16, places=2)
         self.assertAlmostEqual(words["was"], 1.28, places=2)
         self.assertAlmostEqual(words["Whereas"], 7.52, places=2)
+
+    # -- words that sit only in untagged lines (found 2026-11-23, fixed 2026-12-03)
+    def _untagged_text(self):
+        cues = captions.parse_vtt(ASR_UNTAGGED_VTT)
+        cleaner = captions.Cleaner()
+        entries = captions.entries_timed(cues, "asr", cleaner)
+        return entries, cleaner, " ".join(t for _s, _e, t, _w in entries)
+
+    def test_a_last_word_with_no_tags_is_kept(self):
+        entries, cleaner, text = self._untagged_text()
+        self.assertIn("will not remain your slaves. >> Yuval, great to see you again.", text)
+        slaves = [e for e in entries if e[2] == "slaves."]
+        self.assertEqual(len(slaves), 1)
+        self.assertIsNone(slaves[0][3])  # no word times: the time interpolates inside its cue
+        self.assertEqual(slaves[0][0], 15.0)
+        untimed = [t for _s, _e, t, w in entries if w is None]
+        self.assertIn("slaves.", untimed)
+        self.assertNotIn("in", untimed)  # the first word of the next line, shown early
+        self.assertNotIn("it", untimed)
+        self.assertEqual(cleaner.untimed, len(untimed))
+
+    def test_the_first_word_of_the_next_line_shown_early_is_not_doubled(self):
+        _entries, _cleaner, text = self._untagged_text()
+        self.assertIn("successful in accumulating more power,", text)
+        self.assertNotIn("in in", text)
+
+    def test_an_early_word_cut_short_is_not_doubled(self):
+        _entries, _cleaner, text = self._untagged_text()
+        self.assertIn("realize that it's incredibly scary.", text)
+        self.assertNotIn("it it's", text)
+
+    def test_which_untagged_lines_are_only_the_start_of_the_next_line(self):
+        f = captions._starts_the_line
+        self.assertTrue(f("in", "in accumulating more power,"))
+        self.assertTrue(f("it", "it's incredibly scary."))
+        self.assertTrue(f("I", ">> I I think you talk"))
+        self.assertTrue(f(">> And", ">> And then they'd have to raise"))
+        self.assertFalse(f("slaves.", ">> Yuval, great to see you again."))
+        self.assertFalse(f("happening", "that are going to"))
+        self.assertFalse(f("a", "and then"))  # a real "a" is not cut short "and"
+        self.assertFalse(f("in", None))
+
+    def test_the_untagged_word_gets_a_time_inside_its_cue(self):
+        timed = TM.from_vtt(ASR_UNTAGGED_VTT, "asr")
+        i = timed.words.index("slaves")
+        self.assertAlmostEqual(timed.times[i], 15.0, delta=0.01)
+        self.assertEqual(timed.words[i - 1], "your")
 
     def test_work_gives_the_second_a_line_starts_and_the_link(self):
         with tempfile.TemporaryDirectory() as d:
