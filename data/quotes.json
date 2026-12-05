@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-03T20:27:09.232Z",
+  "updatedAt": "2026-12-05T20:37:25.483Z",
   "quotes": [
     {
       "id": "q_9641f066b009",
@@ -7623,6 +7623,66 @@
       "favorite": false,
       "note": "",
       "addedAt": "2026-08-31"
+    },
+    {
+      "id": "q_12499746423c",
+      "text": "I met a guy at an AI safety conference who had maybe a good idea: AI's optimization function should be to maximize the freedom of action of humanity, short of harming other humans.",
+      "author": "Elon Musk",
+      "work": "Elon Musk on God, AI and the Future of Humanity",
+      "workKind": "interview",
+      "year": 2026,
+      "source": {
+        "kind": "curated",
+        "url": "https://youtu.be/-c2zvob2TN0?t=1552",
+        "locator": "God Coded, Elon Musk to Liel Leibovitz · 25:52, paraphrase of his account of a guy's idea that AI should maximize human freedom of action"
+      },
+      "tags": [
+        "ai",
+        "alignment",
+        "freedom of action",
+        "paraphrase"
+      ],
+      "themes": [
+        "freedom",
+        "technology"
+      ],
+      "lang": "en",
+      "verification": {
+        "status": "disputed",
+        "note": "Paraphrase, not Musk's words: about 40% shorter than what he said at 25:52, keeping his framing ('a guy at an AI safety conference', 'maybe a good idea', 'short of harming other humans') and cutting the detour and the gloss. His words there, in YouTube's machine caption track (en-orig, fetched with yt-dlp on 2026-12-05): \"I met a guy once at an AI safety conference in Puerto Rico a long time ago that had maybe a good idea for the optimization function of AI being to maximize the freedom of action of humanity. Essentially we get to do the most amount of things that we can possibly want to do, short of harming other humans, I guess.\" Not checked against the audio."
+      },
+      "favorite": false,
+      "note": "A paraphrase, not Musk's own words.",
+      "addedAt": "2026-12-05"
+    },
+    {
+      "id": "q_2b5e43bf6a17",
+      "text": "I actually think about the fact that we decompress from a single cell. That's just an incredible thing that we started as one cell and look how far we've come. And people should be quite pleased with the fact that they've gone from one cell to 35 trillion cells. Like everyone's a huge overachiever on this front.",
+      "author": "Elon Musk",
+      "work": "Elon Musk on God, AI and the Future of Humanity",
+      "workKind": "interview",
+      "year": 2026,
+      "source": {
+        "kind": "curated",
+        "url": "https://youtu.be/-c2zvob2TN0?t=1148",
+        "locator": "God Coded, Elon Musk to Liel Leibovitz · 19:08, on every human starting as a single cell"
+      },
+      "tags": [
+        "biology",
+        "cells"
+      ],
+      "themes": [
+        "nature",
+        "science"
+      ],
+      "lang": "en",
+      "verification": {
+        "status": "reported",
+        "note": "Read in YouTube's machine caption track (en-orig) of the video, fetched with yt-dlp on 2026-12-05, and lined up against that transcript word by word. Not checked against the audio. Edits to the transcript wording: removed \"the\" (repeated), \"as as being that that\" (false start or stutter), \"quite\" (repeated), \"that\" (repeated), \"they've\" (repeated), \"you know\" (filler). Capitalisation and punctuation tidied. The quote starts after the opening \"I mean\". The quote stops before the closing \"you know\"."
+      },
+      "favorite": false,
+      "note": "",
+      "addedAt": "2026-12-05"
     }
   ]
 }
