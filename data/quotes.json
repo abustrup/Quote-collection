@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-05T20:37:25.483Z",
+  "updatedAt": "2026-12-06T00:32:49.889Z",
   "quotes": [
     {
       "id": "q_9641f066b009",
@@ -7683,6 +7683,34 @@
       "favorite": false,
       "note": "",
       "addedAt": "2026-12-05"
+    },
+    {
+      "id": "q_5e03de232401",
+      "text": "I've never felt so challenged intellectually. I am working so much harder now, and everything is difficult, and I realized it's because all of the easy stuff is done. It's handled for me.",
+      "author": "Simon Willison",
+      "work": "Coding is solved: Now what do we do?",
+      "workKind": "interview",
+      "year": 2026,
+      "source": {
+        "kind": "manual",
+        "url": "https://youtu.be/izuAcwXLDso?t=2125",
+        "locator": "Simon Willison to Lenny Rachitsky · 35:25, on why the work got harder"
+      },
+      "tags": [
+        "ai"
+      ],
+      "themes": [
+        "work",
+        "technology"
+      ],
+      "lang": "en",
+      "verification": {
+        "status": "reported",
+        "note": "Read in YouTube's machine caption track (en-orig) of the video, fetched with yt-dlp on 2026-11-30, and lined up against that transcript word by word. Not checked against the audio. Edits to the transcript wording: removed \"like\" (filler), \"it just\" (false start before 'everything is difficult'), \"is\" (repeated). Capitalisation and punctuation tidied."
+      },
+      "favorite": false,
+      "note": "",
+      "addedAt": "2026-12-06"
     }
   ]
 }
