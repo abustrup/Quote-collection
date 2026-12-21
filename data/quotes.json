@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-06T00:32:49.889Z",
+  "updatedAt": "2026-12-21T20:53:03.798Z",
   "quotes": [
     {
       "id": "q_9641f066b009",
@@ -7711,6 +7711,35 @@
       "favorite": false,
       "note": "",
       "addedAt": "2026-08-31"
+    },
+    {
+      "id": "q_eb650c881898",
+      "text": "The thought experiment of what if we were just a brain in a vat is actually our reality. We are a brain in a vat. Vat is our skull.",
+      "author": "Elon Musk",
+      "work": "Elon Musk on God, AI and the Future of Humanity",
+      "workKind": "interview",
+      "year": 2026,
+      "source": {
+        "kind": "curated",
+        "url": "https://youtu.be/-c2zvob2TN0?t=678",
+        "locator": "God Coded, Elon Musk to Liel Leibovitz · 11:18, on being a brain in a vat"
+      },
+      "tags": [
+        "brain in a vat",
+        "neuroscience"
+      ],
+      "themes": [
+        "mind",
+        "science"
+      ],
+      "lang": "en",
+      "verification": {
+        "status": "reported",
+        "note": "Read in YouTube's machine caption track (en-orig) of the video, fetched with yt-dlp on 2026-12-21, and lined up against that transcript word by word. Not checked against the audio. No words cut, changed or added. Capitalisation and punctuation tidied. The quote starts after the opening \"So, the\"."
+      },
+      "favorite": false,
+      "note": "",
+      "addedAt": "2026-12-21"
     }
   ]
 }
