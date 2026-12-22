@@ -2961,6 +2961,35 @@
       "addedAt": "2026-12-05"
     },
     {
+      "id": "q_eb650c881898",
+      "text": "The thought experiment of what if we were just a brain in a vat is actually our reality. We are a brain in a vat. Vat is our skull.",
+      "author": "Elon Musk",
+      "work": "Elon Musk on God, AI and the Future of Humanity",
+      "workKind": "interview",
+      "year": 2026,
+      "source": {
+        "kind": "curated",
+        "url": "https://youtu.be/-c2zvob2TN0?t=678",
+        "locator": "God Coded, Elon Musk to Liel Leibovitz · 11:18, on being a brain in a vat"
+      },
+      "tags": [
+        "brain in a vat",
+        "neuroscience"
+      ],
+      "themes": [
+        "mind",
+        "science"
+      ],
+      "lang": "en",
+      "verification": {
+        "status": "reported",
+        "note": "Read in YouTube's machine caption track (en-orig) of the video, fetched with yt-dlp on 2026-12-21, and lined up against that transcript word by word. Not checked against the audio. No words cut, changed or added. Capitalisation and punctuation tidied. The quote starts after the opening \"So, the\"."
+      },
+      "favorite": false,
+      "note": "",
+      "addedAt": "2026-12-21"
+    },
+    {
       "id": "q_b3ddb75a7ac5",
       "text": "Corporations that are purely AI and robotics will vastly outperform any corporations that have people in the loop.",
       "author": "Elon Musk",
@@ -7711,35 +7740,6 @@
       "favorite": false,
       "note": "",
       "addedAt": "2026-08-31"
-    },
-    {
-      "id": "q_eb650c881898",
-      "text": "The thought experiment of what if we were just a brain in a vat is actually our reality. We are a brain in a vat. Vat is our skull.",
-      "author": "Elon Musk",
-      "work": "Elon Musk on God, AI and the Future of Humanity",
-      "workKind": "interview",
-      "year": 2026,
-      "source": {
-        "kind": "curated",
-        "url": "https://youtu.be/-c2zvob2TN0?t=678",
-        "locator": "God Coded, Elon Musk to Liel Leibovitz · 11:18, on being a brain in a vat"
-      },
-      "tags": [
-        "brain in a vat",
-        "neuroscience"
-      ],
-      "themes": [
-        "mind",
-        "science"
-      ],
-      "lang": "en",
-      "verification": {
-        "status": "reported",
-        "note": "Read in YouTube's machine caption track (en-orig) of the video, fetched with yt-dlp on 2026-12-21, and lined up against that transcript word by word. Not checked against the audio. No words cut, changed or added. Capitalisation and punctuation tidied. The quote starts after the opening \"So, the\"."
-      },
-      "favorite": false,
-      "note": "",
-      "addedAt": "2026-12-21"
     }
   ]
 }
