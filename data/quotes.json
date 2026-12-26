@@ -7405,6 +7405,35 @@
       "addedAt": "2026-08-02"
     },
     {
+      "id": "q_7f1f293b5b51",
+      "text": "The aim of philosophy, abstractly formulated, is to understand how things in the broadest possible sense of the term hang together in the broadest possible sense of the term.",
+      "author": "Wilfrid Sellars",
+      "work": "Philosophy and the Scientific Image of Man",
+      "workKind": "essay",
+      "year": 1962,
+      "source": {
+        "kind": "curated",
+        "url": "https://www.ditext.com/sellars/psim.html",
+        "locator": "I. The Philosophical Quest, opening sentence"
+      },
+      "tags": [
+        "philosophy",
+        "metaphilosophy"
+      ],
+      "themes": [
+        "knowledge",
+        "meaning"
+      ],
+      "lang": "en",
+      "verification": {
+        "status": "verified",
+        "note": "String-matched character for character against a full online transcription of the essay at ditext.com (18,776 words) on 2026-12-25. Published in Frontiers of Science and Philosophy, ed. Robert Colodny, University of Pittsburgh Press, 1962, pp. 35-78; reprinted in Science, Perception and Reality (1963). Not checked against the printed book."
+      },
+      "favorite": false,
+      "note": "",
+      "addedAt": "2026-12-25"
+    },
+    {
       "id": "q_296e6adda194",
       "text": "My biggest fear is that it's not a specific scenario like AI creating a virus or killer robots. It's really that in five or 10 or 20 years, all humans will just have no idea what is happening anymore.",
       "author": "Yuval Noah Harari",
@@ -7740,35 +7769,6 @@
       "favorite": false,
       "note": "",
       "addedAt": "2026-08-31"
-    },
-    {
-      "id": "q_7f1f293b5b51",
-      "text": "The aim of philosophy, abstractly formulated, is to understand how things in the broadest possible sense of the term hang together in the broadest possible sense of the term.",
-      "author": "Wilfrid Sellars",
-      "work": "Philosophy and the Scientific Image of Man",
-      "workKind": "essay",
-      "year": 1962,
-      "source": {
-        "kind": "curated",
-        "url": "https://www.ditext.com/sellars/psim.html",
-        "locator": "I. The Philosophical Quest, opening sentence"
-      },
-      "tags": [
-        "philosophy",
-        "metaphilosophy"
-      ],
-      "themes": [
-        "knowledge",
-        "meaning"
-      ],
-      "lang": "en",
-      "verification": {
-        "status": "verified",
-        "note": "String-matched character for character against a full online transcription of the essay at ditext.com (18,776 words) on 2026-12-25. Published in Frontiers of Science and Philosophy, ed. Robert Colodny, University of Pittsburgh Press, 1962, pp. 35-78; reprinted in Science, Perception and Reality (1963). Not checked against the printed book."
-      },
-      "favorite": false,
-      "note": "",
-      "addedAt": "2026-12-25"
     }
   ]
 }
