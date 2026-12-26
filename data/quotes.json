@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-25T14:58:04.405Z",
+  "updatedAt": "2026-12-26T22:18:58.303Z",
   "quotes": [
     {
       "id": "q_9641f066b009",
@@ -7769,6 +7769,383 @@
       "favorite": false,
       "note": "",
       "addedAt": "2026-08-31"
+    },
+    {
+      "id": "q_a7d16db11832",
+      "text": "There's one more category that doesn't fit neatly into the others: work where the effort itself carries meaning beyond the output.",
+      "author": "Ethan Mollick",
+      "work": "Co-Existence: The Next Phase of AI",
+      "workKind": "book",
+      "year": 2026,
+      "source": {
+        "kind": "curated",
+        "url": null,
+        "locator": "Chapter 5: How to Think Like a Human, p. 78"
+      },
+      "tags": [
+        "ai",
+        "effort"
+      ],
+      "themes": [
+        "work",
+        "meaning"
+      ],
+      "lang": "en",
+      "verification": {
+        "status": "verified",
+        "note": "Read in the full text of the ebook edition (Portfolio/Penguin, 2026) on 2026-12-26 and string-matched against it. Page number from the print edition's page list. No words cut, changed or added. The quote starts mid-sentence, after \"…footnote\")] #### When the work signals something that matters\"."
+      },
+      "favorite": false,
+      "note": "",
+      "addedAt": "2026-12-26"
+    },
+    {
+      "id": "q_e4d9072ec75e",
+      "text": "But the Bitter Lesson is not as all-consuming as it might first appear. The lesson only applies when you can clearly specify what \"good\" looks like.",
+      "author": "Ethan Mollick",
+      "work": "Co-Existence: The Next Phase of AI",
+      "workKind": "book",
+      "year": 2026,
+      "source": {
+        "kind": "curated",
+        "url": null,
+        "locator": "Chapter 5: How to Think Like a Human, p. 82"
+      },
+      "tags": [
+        "ai",
+        "bitter-lesson"
+      ],
+      "themes": [
+        "technology",
+        "knowledge"
+      ],
+      "lang": "en",
+      "verification": {
+        "status": "verified",
+        "note": "Read in the full text of the ebook edition (Portfolio/Penguin, 2026) on 2026-12-26 and string-matched against it. Page number from the print edition's page list. No words cut, changed or added."
+      },
+      "favorite": false,
+      "note": "",
+      "addedAt": "2026-12-26"
+    },
+    {
+      "id": "q_d984faf08179",
+      "text": "But what is that edge, exactly? I've come to think that there are four capabilities that matter most: deep knowledge, wide knowledge, taste, and agency.",
+      "author": "Ethan Mollick",
+      "work": "Co-Existence: The Next Phase of AI",
+      "workKind": "book",
+      "year": 2026,
+      "source": {
+        "kind": "curated",
+        "url": null,
+        "locator": "Chapter 5: How to Think Like a Human, p. 83"
+      },
+      "tags": [
+        "ai",
+        "taste"
+      ],
+      "themes": [
+        "knowledge",
+        "agency"
+      ],
+      "lang": "en",
+      "verification": {
+        "status": "verified",
+        "note": "Read in the full text of the ebook edition (Portfolio/Penguin, 2026) on 2026-12-26 and string-matched against it. Page number from the print edition's page list. No words cut, changed or added."
+      },
+      "favorite": false,
+      "note": "",
+      "addedAt": "2026-12-26"
+    },
+    {
+      "id": "q_574b5a7becb3",
+      "text": "You will find the hardest part isn't the experimentation itself, it's giving yourself permission to experiment when no one asked you to.",
+      "author": "Ethan Mollick",
+      "work": "Co-Existence: The Next Phase of AI",
+      "workKind": "book",
+      "year": 2026,
+      "source": {
+        "kind": "curated",
+        "url": null,
+        "locator": "Chapter 5: How to Think Like a Human, p. 91"
+      },
+      "tags": [
+        "ai",
+        "experimentation"
+      ],
+      "themes": [
+        "agency",
+        "work"
+      ],
+      "lang": "en",
+      "verification": {
+        "status": "verified",
+        "note": "Read in the full text of the ebook edition (Portfolio/Penguin, 2026) on 2026-12-26 and string-matched against it. Page number from the print edition's page list. No words cut, changed or added."
+      },
+      "favorite": false,
+      "note": "",
+      "addedAt": "2026-12-26"
+    },
+    {
+      "id": "q_45f2f86b7be2",
+      "text": "It is how to be the kind of thinker who can hold the context that I cannot. How to be a better steward of your own judgment, precisely because you've started outsourcing parts of the work that used to exercise it.",
+      "author": "Claude",
+      "work": "Co-Existence: The Next Phase of AI",
+      "workKind": "book",
+      "year": 2026,
+      "source": {
+        "kind": "curated",
+        "url": null,
+        "locator": "Claude's note in the book, The First Coda, p. 112–113"
+      },
+      "tags": [
+        "ai",
+        "judgment"
+      ],
+      "themes": [
+        "knowledge",
+        "technology"
+      ],
+      "lang": "en",
+      "verification": {
+        "status": "verified",
+        "note": "Read in the full text of the ebook edition (Portfolio/Penguin, 2026) on 2026-12-26 and string-matched against it. Page number from the print edition's page list. No words cut, changed or added."
+      },
+      "favorite": false,
+      "note": "",
+      "addedAt": "2026-12-26"
+    },
+    {
+      "id": "q_810d14aafcd9",
+      "text": "Calling this \"auto-complete\" is like calling the human brain \"a machine built to ensure survival.\"",
+      "author": "Ethan Mollick",
+      "work": "Co-Existence: The Next Phase of AI",
+      "workKind": "book",
+      "year": 2026,
+      "source": {
+        "kind": "curated",
+        "url": null,
+        "locator": "Chapter 10: Who Is on the Other End of the Line?, p. 172"
+      },
+      "tags": [
+        "ai",
+        "emergence"
+      ],
+      "themes": [
+        "technology",
+        "mind"
+      ],
+      "lang": "en",
+      "verification": {
+        "status": "verified",
+        "note": "Read in the full text of the ebook edition (Portfolio/Penguin, 2026) on 2026-12-26 and string-matched against it. Page number from the print edition's page list. No words cut, changed or added."
+      },
+      "favorite": false,
+      "note": "",
+      "addedAt": "2026-12-26"
+    },
+    {
+      "id": "q_2bba1474c162",
+      "text": "This is a common feature in biological evolution, like bird feathers, which evolved for warmth before they were ever used for flight.",
+      "author": "Ethan Mollick",
+      "work": "Co-Existence: The Next Phase of AI",
+      "workKind": "book",
+      "year": 2026,
+      "source": {
+        "kind": "curated",
+        "url": null,
+        "locator": "Chapter 10: Who Is on the Other End of the Line?, p. 173"
+      },
+      "tags": [
+        "evolution",
+        "ai"
+      ],
+      "themes": [
+        "nature",
+        "science"
+      ],
+      "lang": "en",
+      "verification": {
+        "status": "verified",
+        "note": "Read in the full text of the ebook edition (Portfolio/Penguin, 2026) on 2026-12-26 and string-matched against it. Page number from the print edition's page list. No words cut, changed or added."
+      },
+      "favorite": false,
+      "note": "",
+      "addedAt": "2026-12-26"
+    },
+    {
+      "id": "q_a57e1e35cf57",
+      "text": "Despite planning horizons that stretch a decade or more, almost no organization I encounter has a serious strategy for continued AI improvement. They have an \"AI strategy,\" of course, but it is built around the real challenges of adopting AI as it is today, often for very narrow purposes.",
+      "author": "Ethan Mollick",
+      "work": "Co-Existence: The Next Phase of AI",
+      "workKind": "book",
+      "year": 2026,
+      "source": {
+        "kind": "curated",
+        "url": null,
+        "locator": "Chapter 11: The Elevator and the Eschaton, p. 183–184"
+      },
+      "tags": [
+        "ai",
+        "strategy"
+      ],
+      "themes": [
+        "work",
+        "technology"
+      ],
+      "lang": "en",
+      "verification": {
+        "status": "verified",
+        "note": "Read in the full text of the ebook edition (Portfolio/Penguin, 2026) on 2026-12-26 and string-matched against it. Page number from the print edition's page list. No words cut, changed or added."
+      },
+      "favorite": false,
+      "note": "",
+      "addedAt": "2026-12-26"
+    },
+    {
+      "id": "q_c9c6284556a8",
+      "text": "In either case, the worst thing you can do is nothing. And the second-worst thing is to plan only for today's AI.",
+      "author": "Ethan Mollick",
+      "work": "Co-Existence: The Next Phase of AI",
+      "workKind": "book",
+      "year": 2026,
+      "source": {
+        "kind": "curated",
+        "url": null,
+        "locator": "Chapter 11: The Elevator and the Eschaton, p. 199"
+      },
+      "tags": [
+        "ai",
+        "strategy"
+      ],
+      "themes": [
+        "agency",
+        "progress"
+      ],
+      "lang": "en",
+      "verification": {
+        "status": "verified",
+        "note": "Read in the full text of the ebook edition (Portfolio/Penguin, 2026) on 2026-12-26 and string-matched against it. Page number from the print edition's page list. No words cut, changed or added."
+      },
+      "favorite": false,
+      "note": "",
+      "addedAt": "2026-12-26"
+    },
+    {
+      "id": "q_17a23b5d21bf",
+      "text": "Speeding up one link in an unchanged chain doesn't create value. It creates a pileup somewhere else.",
+      "author": "Ethan Mollick",
+      "work": "Co-Existence: The Next Phase of AI",
+      "workKind": "book",
+      "year": 2026,
+      "source": {
+        "kind": "curated",
+        "url": null,
+        "locator": "Chapter 7: AI and Work, p. 119"
+      },
+      "tags": [
+        "ai",
+        "bottleneck"
+      ],
+      "themes": [
+        "work",
+        "progress"
+      ],
+      "lang": "en",
+      "verification": {
+        "status": "verified",
+        "note": "Read in the full text of the ebook edition (Portfolio/Penguin, 2026) on 2026-12-26 and string-matched against it. Page number from the print edition's page list. No words cut, changed or added."
+      },
+      "favorite": false,
+      "note": "",
+      "addedAt": "2026-12-26"
+    },
+    {
+      "id": "q_04fb0e00ad6d",
+      "text": "Leading AI well, it turns out, looks very similar to leading well overall.",
+      "author": "Ethan Mollick",
+      "work": "Co-Existence: The Next Phase of AI",
+      "workKind": "book",
+      "year": 2026,
+      "source": {
+        "kind": "curated",
+        "url": null,
+        "locator": "Chapter 4: How to Work with AI, p. 64"
+      },
+      "tags": [
+        "ai",
+        "leadership"
+      ],
+      "themes": [
+        "work",
+        "character"
+      ],
+      "lang": "en",
+      "verification": {
+        "status": "verified",
+        "note": "Read in the full text of the ebook edition (Portfolio/Penguin, 2026) on 2026-12-26 and string-matched against it. Page number from the print edition's page list. No words cut, changed or added."
+      },
+      "favorite": false,
+      "note": "",
+      "addedAt": "2026-12-26"
+    },
+    {
+      "id": "q_c4cc65eee925",
+      "text": "A centaur is a human assisted by a machine, but a reverse centaur is a machine that uses a human as its appendage.",
+      "author": "Ethan Mollick",
+      "work": "Co-Existence: The Next Phase of AI",
+      "workKind": "book",
+      "year": 2026,
+      "source": {
+        "kind": "curated",
+        "url": null,
+        "locator": "Chapter 7: AI and Work, p. 125, on Cory Doctorow's idea of the reverse centaur"
+      },
+      "tags": [
+        "ai",
+        "centaur"
+      ],
+      "themes": [
+        "work",
+        "technology"
+      ],
+      "lang": "en",
+      "verification": {
+        "status": "verified",
+        "note": "Read in the full text of the ebook edition (Portfolio/Penguin, 2026) on 2026-12-26 and string-matched against it. Page number from the print edition's page list. No words cut, changed or added."
+      },
+      "favorite": false,
+      "note": "",
+      "addedAt": "2026-12-26"
+    },
+    {
+      "id": "q_a88eef5a7e3d",
+      "text": "Skill develops, he argues, when junior workers get three things: challenge (appropriately difficult tasks), complexity (exposure to the full system, not just narrow pieces), and connection (a bond of trust with a senior practitioner).",
+      "author": "Ethan Mollick",
+      "work": "Co-Existence: The Next Phase of AI",
+      "workKind": "book",
+      "year": 2026,
+      "source": {
+        "kind": "curated",
+        "url": null,
+        "locator": "Chapter 8: Education, p. 151, summing up Matt Beane's \"skill code\""
+      },
+      "tags": [
+        "ai",
+        "skill"
+      ],
+      "themes": [
+        "knowledge",
+        "work"
+      ],
+      "lang": "en",
+      "verification": {
+        "status": "verified",
+        "note": "Read in the full text of the ebook edition (Portfolio/Penguin, 2026) on 2026-12-26 and string-matched against it. Page number from the print edition's page list. No words cut, changed or added."
+      },
+      "favorite": false,
+      "note": "",
+      "addedAt": "2026-12-26"
     }
   ]
 }
