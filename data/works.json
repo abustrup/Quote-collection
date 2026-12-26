@@ -361,7 +361,7 @@
       "year": 2026,
       "kind": "book",
       "subject": "technology",
-      "shelf": "to-read",
+      "shelf": "read",
       "pages": 240,
       "added": "2026-11-28",
       "cover": "assets/covers/co-existence-the-next-phase-of-ai.webp",
@@ -369,7 +369,8 @@
         530,
         800
       ],
-      "coverSource": "penguinrandomhouse:9798217181391"
+      "coverSource": "penguinrandomhouse:9798217181391",
+      "read": "2026-12-26"
     },
     {
       "title": "Crime and Punishment",
